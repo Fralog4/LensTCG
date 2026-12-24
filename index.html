@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LensTCG — Privacy Policy &amp; Info Legali</title>
+  <meta name="description" content="Privacy Policy ufficiale, informativa sul trattamento dei dati e note legali per l'app Android LensTCG." />
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #131822;
+      --surface-alt: #1a2130;
+      --border: #273145;
+      --text: #eef2f8;
+      --muted: #9aa7bd;
+      --accent: #ff6d00;
+      --accent-soft: rgba(255, 109, 0, 0.14);
+      --green: #00e676;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .logo {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(255, 109, 0, 0.45);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      color: var(--accent);
+      font-size: 18px;
+      letter-spacing: -0.5px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 1.45rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .brand p {
+      margin: 2px 0 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 6px 12px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 1.18rem;
+      font-weight: 750;
+      color: #fff;
+    }
+    .card h3 {
+      margin: 18px 0 6px;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .card p, .card li {
+      color: #d6deeb;
+      font-size: 0.95rem;
+    }
+    .card ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+    .card li { margin-bottom: 6px; }
+    .highlight {
+      display: inline-block;
+      background: rgba(0, 230, 118, 0.12);
+      border: 1px solid rgba(0, 230, 118, 0.35);
+      color: var(--green);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    footer {
+      margin-top: 32px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.84rem;
+    }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="it"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">LT</div>
+        <div>
+          <h1>LensTCG</h1>
+          <p data-lang="it">Scanner TCG, Portfolio, Binder 3D &amp; Deck Editor</p>
+          <p data-lang="en">TCG Scanner, Portfolio, 3D Binder &amp; Deck Editor</p>
+        </div>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button class="lang-btn active" id="btn-it" onclick="setLang('it')">Italiano</button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <nav>
+      <a class="pill" href="#privacy" data-lang="it">Privacy Policy</a>
+      <a class="pill" href="#privacy" data-lang="en">Privacy Policy</a>
+      <a class="pill" href="#disclaimer" data-lang="it">Note Legali &amp; Marchi</a>
+      <a class="pill" href="#disclaimer" data-lang="en">Legal &amp; Trademarks</a>
+      <a class="pill" href="#support" data-lang="it">Contatti</a>
+      <a class="pill" href="#support" data-lang="en">Contact</a>
+    </nav>
+
+    <!-- ITALIANO -->
+    <main data-lang="it">
+      <section class="card" id="privacy">
+        <span class="highlight">Elaborazione 100% locale • Nessun account richiesto</span>
+        <h2>Privacy Policy di LensTCG</h2>
+        <p>
+          La presente informativa descrive come l'applicazione Android <strong>LensTCG</strong>
+          (package <code>com.lenstcg.app</code>) tratta i dati degli utenti.
+          Ultimo aggiornamento: <strong>25 dicembre 2026</strong>.
+        </p>
+
+        <h3>1. Titolare e Contatto</h3>
+        <p>
+          Per qualsiasi richiesta relativa alla privacy puoi contattare lo sviluppatore all'indirizzo:
+          <a href="mailto:fralogdev04@gmail.com">fralogdev04@gmail.com</a>.
+        </p>
+
+        <h3>2. Uso della Fotocamera (<code>android.permission.CAMERA</code>)</h3>
+        <p>
+          L'accesso alla fotocamera viene utilizzato esclusivamente per inquadrare e riconoscere le carte
+          collezionabili in tempo reale direttamente sul dispositivo (tramite motore locale OpenCV e Google ML Kit on-device).
+          <strong>Nessuna foto, immagine o flusso video viene inviato, archiviato o condiviso su server esterni.</strong>
+        </p>
+
+        <h3>3. Dati Personali e Archiviazione Locale</h3>
+        <ul>
+          <li>LensTCG non richiede registrazione, login o creazione di un account.</li>
+          <li>Collezione personale, Portfolio, Wishlist, Mazzi, snapshot e preferenze vengono salvati esclusivamente nella memoria locale del dispositivo (database SQLite/Room e SharedPreferences).</li>
+          <li>Non raccogliamo né vendiamo dati personali, identificatori pubblicitari o dati di localizzazione.</li>
+        </ul>
+
+        <h3>4. Connessioni di Rete e Servizi di Terze Parti</h3>
+        <p>
+          La connessione Internet (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>) viene impiegata unicamente per:
+        </p>
+        <ul>
+          <li>Scaricare cataloghi carte, immagini e quotazioni di mercato pubbliche da fonti esterne (YGOPRODeck, Scryfall, TCGdex, OPTCG API, Cardmarket).</li>
+          <li>Recuperare le notizie pubbliche relative ai giochi di carte collezionabili.</li>
+        </ul>
+
+        <h3>5. Notifiche (<code>POST_NOTIFICATIONS</code>)</h3>
+        <p>
+          Le notifiche sono facoltative e generate esclusivamente in locale sul dispositivo (ad esempio promemoria giornalieri o avvisi sui prezzi della Wishlist impostati dall'utente).
+        </p>
+
+        <h3>6. Backup, Esportazione ed Eliminazione dei Dati</h3>
+        <p>
+          Puoi esportare o importare manualmente la tua collezione in formato CSV o JSON, oppure usufruire del backup standard di Android se abilitato sul tuo dispositivo.
+          Puoi eliminare tutti i dati locali in qualsiasi momento cancellando i dati dell'app dalle impostazioni di Android o disinstallando LensTCG.
+        </p>
+      </section>
+
+      <section class="card" id="disclaimer">
+        <h2>Note Legali &amp; Disclaimer Marchi TCG</h2>
+        <p>
+          <strong>LensTCG</strong> è un'applicazione indipendente non ufficiale realizzata per collezionisti e giocatori.
+          Non è affiliata, sponsorizzata, autorizzata o approvata da:
+        </p>
+        <ul>
+          <li><strong>Konami Digital Entertainment</strong> (Yu-Gi-Oh!)</li>
+          <li><strong>Wizards of the Coast</strong> (Magic: The Gathering)</li>
+          <li><strong>The Pokémon Company / Nintendo / Creatures / Game Freak</strong> (Pokémon TCG)</li>
+          <li><strong>Bandai</strong> (One Piece Card Game)</li>
+        </ul>
+        <p>
+          Tutti i nomi dei giochi, loghi, simboli e artwork delle carte appartengono ai rispettivi proprietari.
+        </p>
+      </section>
+
+      <section class="card" id="support">
+        <h2>Supporto &amp; Contatti</h2>
+        <p>
+          Hai trovato un bug, vuoi segnalare un problema o richiedere informazioni?
+          Scrivici a <a href="mailto:fralogdev04@gmail.com">fralogdev04@gmail.com</a>.
+        </p>
+      </section>
+    </main>
+
+    <!-- ENGLISH -->
+    <main data-lang="en">
+      <section class="card" id="privacy-en">
+        <span class="highlight">100% On-Device Processing • No Account Required</span>
+        <h2>LensTCG Privacy Policy</h2>
+        <p>
+          This Privacy Policy explains how the Android application <strong>LensTCG</strong>
+          (package <code>com.lenstcg.app</code>) handles user data.
+          Last updated: <strong>December 25, 2026</strong>.
+        </p>
+
+        <h3>1. Data Controller &amp; Contact</h3>
+        <p>
+          For any privacy-related questions, please contact the developer at:
+          <a href="mailto:fralogdev04@gmail.com">fralogdev04@gmail.com</a>.
+        </p>
+
+        <h3>2. Camera Permission (<code>android.permission.CAMERA</code>)</h3>
+        <p>
+          Camera access is used solely for real-time trading card recognition directly on your device
+          (via local OpenCV and on-device Google ML Kit).
+          <strong>No photos, images, or video streams are ever uploaded, stored, or shared with external servers.</strong>
+        </p>
+
+        <h3>3. Personal Data &amp; Local Storage</h3>
+        <ul>
+          <li>LensTCG does not require registration, login, or an account.</li>
+          <li>Your personal collection, Portfolio, Wishlist, Decks, snapshots, and preferences are stored exclusively locally on your device (SQLite/Room database and SharedPreferences).</li>
+          <li>We do not collect, track, or sell personal data, advertising IDs, or location data.</li>
+        </ul>
+
+        <h3>4. Network Requests &amp; Third-Party APIs</h3>
+        <p>
+          Internet access (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>) is used solely to:
+        </p>
+        <ul>
+          <li>Fetch public card catalogs, artwork, and market prices from third-party sources (YGOPRODeck, Scryfall, TCGdex, OPTCG API, Cardmarket).</li>
+          <li>Retrieve public TCG news feeds.</li>
+        </ul>
+
+        <h3>5. Notifications (<code>POST_NOTIFICATIONS</code>)</h3>
+        <p>
+          Notifications are optional and scheduled locally on your device (e.g., daily reminders or Wishlist price alerts configured by you).
+        </p>
+
+        <h3>6. Backup, Export &amp; Data Deletion</h3>
+        <p>
+          You can manually export or import your collection as CSV or JSON files, or use standard Android backup if enabled on your device.
+          You can delete all local data at any time by clearing app storage in Android settings or uninstalling LensTCG.
+        </p>
+      </section>
+
+      <section class="card" id="disclaimer-en">
+        <h2>Legal Notice &amp; TCG Trademark Disclaimer</h2>
+        <p>
+          <strong>LensTCG</strong> is an independent, unofficial application created for collectors and players.
+          It is not affiliated with, sponsored, endorsed, or approved by:
+        </p>
+        <ul>
+          <li><strong>Konami Digital Entertainment</strong> (Yu-Gi-Oh!)</li>
+          <li><strong>Wizards of the Coast</strong> (Magic: The Gathering)</li>
+          <li><strong>The Pokémon Company / Nintendo / Creatures / Game Freak</strong> (Pokémon TCG)</li>
+          <li><strong>Bandai</strong> (One Piece Card Game)</li>
+        </ul>
+        <p>
+          All game titles, logos, symbols, and card artwork belong to their respective owners.
+        </p>
+      </section>
+
+      <section class="card" id="support-en">
+        <h2>Support &amp; Contact</h2>
+        <p>
+          Found a bug or need assistance? Contact us at
+          <a href="mailto:fralogdev04@gmail.com">fralogdev04@gmail.com</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 LensTCG • <a href="mailto:fralogdev04@gmail.com">fralogdev04@gmail.com</a>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('en', lang === 'en');
+      document.getElementById('btn-it').classList.toggle('active', lang === 'it');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.documentElement.lang = lang;
+    }
+    if (navigator.language && !navigator.language.toLowerCase().startsWith('it')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
